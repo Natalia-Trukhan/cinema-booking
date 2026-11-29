@@ -56,14 +56,14 @@
         "duration": 155
     },
     {
-        "title": "Sharks and people",
-        "director": "Natalia and Kate",
-        "year": 2025,
+        "title": "Sharks and People",
+        "director": "Natalia Chaban",
+        "year": 2010,
         "genre": [
-            "nature",
-            "relationships"
+            "science",
+            "discovery"
         ],
-        "description": "relationships between sharks and people",
+        "description": "About a relationship between sharks and people",
         "duration": 120
     }
 ]
